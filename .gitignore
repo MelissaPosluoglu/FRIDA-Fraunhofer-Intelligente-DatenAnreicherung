@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# Virtualenv
+.venv/
+env/
+venv/
+/backend/screenshots/
+/logs
+logs
+/backend/app/services/screenshots
+/backend/.idea

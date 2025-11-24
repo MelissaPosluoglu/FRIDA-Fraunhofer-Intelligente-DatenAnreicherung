@@ -1,0 +1,797 @@
+{
+  "alle_angebote": [
+    {
+      "modell": "OPEL CORSA",
+      "kategorie": "Economy",
+      "preis_gesamt": 434.84,
+      "preis_pro_tag": 54.36,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.35,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "OPEL CORSA",
+      "kategorie": "Economy",
+      "preis_gesamt": 477.64,
+      "preis_pro_tag": 59.7,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.35,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "RENAULT 5 E-TECH",
+      "kategorie": "Economy",
+      "preis_gesamt": 438.3,
+      "preis_pro_tag": 54.79,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.35,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "RENAULT 5 E-TECH",
+      "kategorie": "Economy",
+      "preis_gesamt": 478.84,
+      "preis_pro_tag": 59.86,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.35,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA KAMIQ",
+      "kategorie": "Compact",
+      "preis_gesamt": 448.39,
+      "preis_pro_tag": 56.05,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA KAMIQ",
+      "kategorie": "Compact",
+      "preis_gesamt": 492.62,
+      "preis_pro_tag": 61.58,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN T-CROSS",
+      "kategorie": "Compact",
+      "preis_gesamt": 452.8,
+      "preis_pro_tag": 56.6,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN T-CROSS",
+      "kategorie": "Compact",
+      "preis_gesamt": 497.5,
+      "preis_pro_tag": 62.19,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "HYUNDAI I30",
+      "kategorie": "Compact",
+      "preis_gesamt": 470.38,
+      "preis_pro_tag": 58.8,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "HYUNDAI I30",
+      "kategorie": "Compact",
+      "preis_gesamt": 516.76,
+      "preis_pro_tag": 64.6,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN POLO NAVI",
+      "kategorie": "Economy",
+      "preis_gesamt": 477.52,
+      "preis_pro_tag": 59.69,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.35,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN POLO NAVI",
+      "kategorie": "Economy",
+      "preis_gesamt": 524.73,
+      "preis_pro_tag": 65.59,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.35,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN GOLF",
+      "kategorie": "Compact",
+      "preis_gesamt": 479.55,
+      "preis_pro_tag": 59.94,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN GOLF",
+      "kategorie": "Compact",
+      "preis_gesamt": 526.99,
+      "preis_pro_tag": 65.87,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN GOLF NAVI",
+      "kategorie": "Compact",
+      "preis_gesamt": 492.74,
+      "preis_pro_tag": 61.59,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN GOLF NAVI",
+      "kategorie": "Compact",
+      "preis_gesamt": 541.5,
+      "preis_pro_tag": 67.69,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN T-ROC",
+      "kategorie": "Compact",
+      "preis_gesamt": 498.32,
+      "preis_pro_tag": 62.29,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN T-ROC",
+      "kategorie": "Compact",
+      "preis_gesamt": 547.44,
+      "preis_pro_tag": 68.43,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SEAT ATECA",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 507.49,
+      "preis_pro_tag": 63.44,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SEAT ATECA",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 557.54,
+      "preis_pro_tag": 69.69,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "NISSAN QASHQAI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 511.89,
+      "preis_pro_tag": 63.99,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "NISSAN QASHQAI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 562.42,
+      "preis_pro_tag": 70.3,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI Q2",
+      "kategorie": "Compact Elite",
+      "preis_gesamt": 515.09,
+      "preis_pro_tag": 64.39,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI Q2",
+      "kategorie": "Compact Elite",
+      "preis_gesamt": 566.11,
+      "preis_pro_tag": 70.76,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "KIA NIRO",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 516.28,
+      "preis_pro_tag": 64.54,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "KIA NIRO",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 567.3,
+      "preis_pro_tag": 70.91,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SEAT ATECA MIT NAVI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 520.68,
+      "preis_pro_tag": 65.08,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SEAT ATECA MIT NAVI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 572.06,
+      "preis_pro_tag": 71.51,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA KAROQ",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 520.68,
+      "preis_pro_tag": 65.08,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA KAROQ",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 572.06,
+      "preis_pro_tag": 71.51,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A3 SPORTBACK",
+      "kategorie": "Compact Elite",
+      "preis_gesamt": 524.37,
+      "preis_pro_tag": 65.55,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A3 SPORTBACK",
+      "kategorie": "Compact Elite",
+      "preis_gesamt": 576.21,
+      "preis_pro_tag": 72.03,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A3 LIMOUSINE",
+      "kategorie": "Intermediate Elite",
+      "preis_gesamt": 529.95,
+      "preis_pro_tag": 66.24,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A3 LIMOUSINE",
+      "kategorie": "Intermediate Elite",
+      "preis_gesamt": 582.16,
+      "preis_pro_tag": 72.77,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI Q3 SPORTBACK",
+      "kategorie": "Intermediate Elite",
+      "preis_gesamt": 534.36,
+      "preis_pro_tag": 66.8,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI Q3 SPORTBACK",
+      "kategorie": "Intermediate Elite",
+      "preis_gesamt": 587.04,
+      "preis_pro_tag": 73.38,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN GOLF VARIANT",
+      "kategorie": "Compact",
+      "preis_gesamt": 555.05,
+      "preis_pro_tag": 69.38,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN GOLF VARIANT",
+      "kategorie": "Compact",
+      "preis_gesamt": 609.98,
+      "preis_pro_tag": 76.25,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN ARTEON",
+      "kategorie": "Fullsize",
+      "preis_gesamt": 646.6,
+      "preis_pro_tag": 80.82,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN ARTEON",
+      "kategorie": "Fullsize",
+      "preis_gesamt": 710.45,
+      "preis_pro_tag": 88.81,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A5 LIMOUSINE",
+      "kategorie": "Fullsize Elite",
+      "preis_gesamt": 658.26,
+      "preis_pro_tag": 82.28,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A5 LIMOUSINE",
+      "kategorie": "Fullsize Elite",
+      "preis_gesamt": 723.29,
+      "preis_pro_tag": 90.41,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SEAT LEON ST",
+      "kategorie": "Compact",
+      "preis_gesamt": 665.03,
+      "preis_pro_tag": 83.13,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SEAT LEON ST",
+      "kategorie": "Compact",
+      "preis_gesamt": 730.91,
+      "preis_pro_tag": 91.36,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.37,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA OCTAVIA KOMBI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 693.33,
+      "preis_pro_tag": 86.67,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA OCTAVIA KOMBI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 762.06,
+      "preis_pro_tag": 95.26,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TIGUAN",
+      "kategorie": "Standard",
+      "preis_gesamt": 693.33,
+      "preis_pro_tag": 86.67,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TIGUAN",
+      "kategorie": "Standard",
+      "preis_gesamt": 762.06,
+      "preis_pro_tag": 95.26,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA OCTAVIA KOMBI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 710.22,
+      "preis_pro_tag": 88.78,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA OCTAVIA KOMBI",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 780.49,
+      "preis_pro_tag": 97.56,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA SUPERB KOMBI",
+      "kategorie": "Standard",
+      "preis_gesamt": 737.32,
+      "preis_pro_tag": 92.16,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "SKODA SUPERB KOMBI",
+      "kategorie": "Standard",
+      "preis_gesamt": 810.33,
+      "preis_pro_tag": 101.29,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TOURAN",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 749.7,
+      "preis_pro_tag": 93.71,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TOURAN",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 823.9,
+      "preis_pro_tag": 102.99,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TOURAN",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 771.33,
+      "preis_pro_tag": 96.42,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TOURAN",
+      "kategorie": "Intermediate",
+      "preis_gesamt": 847.55,
+      "preis_pro_tag": 105.94,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.38,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN ARTEON SHOOTING BREAK",
+      "kategorie": "Fullsize",
+      "preis_gesamt": 773.71,
+      "preis_pro_tag": 96.71,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN ARTEON SHOOTING BREAK",
+      "kategorie": "Fullsize",
+      "preis_gesamt": 850.29,
+      "preis_pro_tag": 106.29,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A5 AVANT",
+      "kategorie": "Fullsize Elite",
+      "preis_gesamt": 778.95,
+      "preis_pro_tag": 97.37,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A5 AVANT",
+      "kategorie": "Fullsize Elite",
+      "preis_gesamt": 856.11,
+      "preis_pro_tag": 107.01,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A5 AVANT",
+      "kategorie": "Fullsize Elite",
+      "preis_gesamt": 862.06,
+      "preis_pro_tag": 107.76,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A5 AVANT",
+      "kategorie": "Fullsize Elite",
+      "preis_gesamt": 947.55,
+      "preis_pro_tag": 118.44,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.43,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A6",
+      "kategorie": "Premium Elite",
+      "preis_gesamt": 1001.66,
+      "preis_pro_tag": 125.21,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A6",
+      "kategorie": "Premium Elite",
+      "preis_gesamt": 1100.94,
+      "preis_pro_tag": 137.62,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A7 SPORTBACK",
+      "kategorie": "Luxury Elite",
+      "preis_gesamt": 1116.99,
+      "preis_pro_tag": 139.62,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A7 SPORTBACK",
+      "kategorie": "Luxury Elite",
+      "preis_gesamt": 1227.93,
+      "preis_pro_tag": 153.49,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A6 AVANT",
+      "kategorie": "Premium Elite",
+      "preis_gesamt": 1146.36,
+      "preis_pro_tag": 143.3,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI A6 AVANT",
+      "kategorie": "Premium Elite",
+      "preis_gesamt": 1260.27,
+      "preis_pro_tag": 157.53,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI E-TRON",
+      "kategorie": "Luxury Elite",
+      "preis_gesamt": 1250.7,
+      "preis_pro_tag": 156.34,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI E-TRON",
+      "kategorie": "Luxury Elite",
+      "preis_gesamt": 1371.27,
+      "preis_pro_tag": 171.41,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI Q5",
+      "kategorie": "Premium Elite",
+      "preis_gesamt": 1261.82,
+      "preis_pro_tag": 157.73,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "AUDI Q5",
+      "kategorie": "Premium Elite",
+      "preis_gesamt": 1387.15,
+      "preis_pro_tag": 173.39,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "MERCEDES-BENZ E KLASSE T-MODELL",
+      "kategorie": "Luxury Elite",
+      "preis_gesamt": 1261.82,
+      "preis_pro_tag": 157.73,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "MERCEDES-BENZ E KLASSE T-MODELL",
+      "kategorie": "Luxury Elite",
+      "preis_gesamt": 1387.15,
+      "preis_pro_tag": 173.39,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "NISSAN PRIMASTAR KOMBI",
+      "kategorie": "Standard",
+      "preis_gesamt": 1578.7,
+      "preis_pro_tag": 197.34,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "NISSAN PRIMASTAR KOMBI",
+      "kategorie": "Standard",
+      "preis_gesamt": 1735.65,
+      "preis_pro_tag": 216.96,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TOUAREG",
+      "kategorie": "Luxury",
+      "preis_gesamt": 1599.62,
+      "preis_pro_tag": 199.95,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN TOUAREG",
+      "kategorie": "Luxury",
+      "preis_gesamt": 1758.84,
+      "preis_pro_tag": 219.86,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.45,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN CARAVELLE",
+      "kategorie": "Standard",
+      "preis_gesamt": 1687.73,
+      "preis_pro_tag": 210.97,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN CARAVELLE",
+      "kategorie": "Standard",
+      "preis_gesamt": 1855.75,
+      "preis_pro_tag": 231.97,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "MERCEDES-BENZ VITO 9-SITZER",
+      "kategorie": "Standard",
+      "preis_gesamt": 1767.52,
+      "preis_pro_tag": 220.94,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "MERCEDES-BENZ VITO 9-SITZER",
+      "kategorie": "Standard",
+      "preis_gesamt": 1943.38,
+      "preis_pro_tag": 242.92,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN T6 KOMBI",
+      "kategorie": "Standard",
+      "preis_gesamt": 1830.42,
+      "preis_pro_tag": 228.8,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "VOLKSWAGEN T6 KOMBI",
+      "kategorie": "Standard",
+      "preis_gesamt": 2012.71,
+      "preis_pro_tag": 251.59,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "MERCEDES-BENZ VITO-COMBI",
+      "kategorie": "Standard Elite",
+      "preis_gesamt": 1892.25,
+      "preis_pro_tag": 236.53,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    },
+    {
+      "modell": "MERCEDES-BENZ VITO-COMBI",
+      "kategorie": "Standard Elite",
+      "preis_gesamt": 2080.72,
+      "preis_pro_tag": 260.09,
+      "inklusive_km": 2400,
+      "preis_pro_km": 0.49,
+      "anbieter": "europcar"
+    }
+  ],
+  "guenstigstes_gesamtes_angebot": {
+    "modell": "OPEL CORSA",
+    "kategorie": "Economy",
+    "preis_gesamt": 434.84,
+    "preis_pro_tag": 54.36,
+    "selbstbeteiligung": 1050.0,
+    "inklusive_km": 2400,
+    "preis_pro_km": 0.35
+  },
+  "guenstigster_kombi": null,
+  "guenstigstes_luxusfahrzeug": {
+    "modell": "AUDI Q2",
+    "kategorie": "Compact Elite",
+    "preis_gesamt": 515.09,
+    "preis_pro_tag": 64.39,
+    "selbstbeteiligung": 1050.0,
+    "inklusive_km": 2400,
+    "preis_pro_km": 0.37
+  }
+}

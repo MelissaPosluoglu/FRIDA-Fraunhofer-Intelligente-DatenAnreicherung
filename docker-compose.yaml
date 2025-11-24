@@ -1,0 +1,131 @@
+version: "3.9"
+
+services:
+  vpn:
+    image: dperson/openvpn-client
+    # cap_add, security_opt, and volume required for the image to function
+    cap_add:
+      - net_admin
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      TZ: 'EST5EDT'
+      VPN_FILES: "openvpn.conf"
+    networks:
+      - default
+    # if using '-d' or 'DNS' you can't enable the `read_only: true` option
+    read_only: true
+    tmpfs:
+      - /run
+      - /tmp
+    restart: unless-stopped
+    security_opt:
+      - label:disable
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./openvpn:/vpn:ro
+    ports:
+      - "8000:8000"
+  minio:
+    image: minio/minio:latest
+    ports:
+      - "9000:9000"  # API
+      - "9001:9001"  # Console
+    volumes:
+      - minio_data:/data
+    environment:
+      - MINIO_ROOT_USER=minioadmin
+      - MINIO_ROOT_PASSWORD=minioadmin
+    command: server /data --console-address ":9001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+  postgres:
+    image: pgvector/pgvector:pg15-bookworm
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: frida
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ${POSTGRES_DB:-postgres} || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    working_dir: /app
+    ports:
+      - "5173:5173"
+    env_file:
+      - ./frontend/.env.production
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    command: ["npm", "run", "dev", "--", "--host"]
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    working_dir: /code
+    volumes:
+      - ./backend:/code
+    depends_on:
+      - postgres
+      - minio
+      - vpn
+    env_file:
+      - ./backend/.env.production
+    environment:
+      - PYTHONUNBUFFERED=1
+      - WATCHFILES_FORCE_POLLING=true
+      - SCRAPER_NAV_TIMEOUT=45000
+      - SCRAPER_MAX_NAV_TIMEOUT=120000
+    network_mode: "service:vpn"
+    shm_size: "1gb"  
+    restart: unless-stopped
+
+  # Init-Container für MinIO: erstellt Bucket + Public-Read
+  minio-init:
+    image: minio/mc:latest
+    depends_on:
+      - minio
+    entrypoint: /bin/sh
+    command: |-
+      -c "echo 'Waiting for MinIO...'; \
+      until (mc alias set local http://minio:9000 $$MINIO_ROOT_USER $$MINIO_ROOT_PASSWORD 2>/dev/null); do \
+        echo 'minio not ready yet'; sleep 2; \
+      done; \
+      echo 'MinIO reachable, configuring...'; \
+      mc mb --ignore-existing local/webscraper-screenshots || true; \
+      mc anonymous set download local/webscraper-screenshots || true; \
+      mc mb --ignore-existing local/cars-images || true; \
+      mc anonymous set download local/cars-images || true; \
+      echo 'Bucket + anonymous download policy applied.'; \
+      tail -f /dev/null"
+    environment:
+      - MINIO_ROOT_USER=minioadmin
+      - MINIO_ROOT_PASSWORD=minioadmin
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  minio_data:
+networks:
+  bridge_vpn:
+    driver: bridge

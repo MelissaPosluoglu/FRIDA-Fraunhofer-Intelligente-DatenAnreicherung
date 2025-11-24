@@ -1,0 +1,37 @@
+client
+remote 97-1-de.cg-dialup.net 443
+dev tun
+proto tcp
+auth-user-pass /etc/openvpn/user.txt
+
+pull-filter ignore redirect-gateway
+
+route-nopull
+
+pull-filter ignore "dhcp-option DNS"
+
+resolv-retry infinite
+# redirect-gateway def1
+persist-key
+persist-tun
+nobind
+
+data-ciphers AES-256-GCM:AES-128-GCM:AES-256-CBC
+data-ciphers-fallback AES-256-CBC
+
+auth SHA256
+ping 5
+
+script-security 2
+remote-cert-tls server
+route-delay 5
+verb 4
+up /etc/openvpn/update-resolv-conf
+down /etc/openvpn/update-resolv-conf
+
+ca ca.crt
+
+cert client.crt
+
+key client.key
+

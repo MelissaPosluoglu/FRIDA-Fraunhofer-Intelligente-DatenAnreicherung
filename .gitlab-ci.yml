@@ -1,0 +1,35 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  only:
+    - main
+  tags:
+    - frida
+  variables:
+    GIT_STRATEGY: fetch
+    GIT_CLEAN_FLAGS: none
+
+  script:
+    - echo "🚀 Deploying on the VM directly via shell runner..."
+
+    # Ensure we are in project root
+    - cd $CI_PROJECT_DIR
+
+    # Safely reset local code to the latest commit of main
+    - git fetch origin main
+    - git checkout main
+    - git reset --hard origin/main
+
+    # Ensure production environment file is used
+    - sed -i 's|\.env\.development|.env.production|g' docker-compose.yaml
+
+    # Tear down old containers
+    - docker compose down
+
+    # Pull latest images (fail if it fails to catch errors)
+    - docker compose pull
+
+    # Build and run using production .env
+    - docker compose  up -d --build --remove-orphans
