@@ -1088,8 +1088,11 @@ def fetch_fda_letters(query: FdaQuery) -> dict:
 
     raw = _run_coro_blocking(_run_browser_task, task, "warning_letters")
 
+
     # Normalize payload
-    if isinstance(raw, BaseModel):
+    if isinstance(raw,FdaLetters):
+        payload: FdaLetters = raw.model_dump()
+    elif isinstance(raw, BaseModel):
         payload: Dict[str, Any] = raw.model_dump()
     elif isinstance(raw, dict):
         payload = raw
@@ -1106,10 +1109,6 @@ def fetch_fda_letters(query: FdaQuery) -> dict:
     out: List[Dict[str, Any]] = []
 
     for it in items:
-        if isinstance(it, BaseModel):
-            it = it.model_dump()
-        if not isinstance(it, dict):
-            continue
 
         posted  = it.get("posted_date") or ""
         issued  = it.get("letter_issue_date") or ""
@@ -1139,7 +1138,7 @@ def fetch_fda_letters(query: FdaQuery) -> dict:
 
     logger.info(
         "FDA letters parsed: count=%d office=%s year=%s type=%s posted_bucket=%s issue_bucket=%s src=%s",
-        len(result.get("warning_letters") or []),
+        len(result.get("warning_letters") or result.get("rows") or []),
         getattr(query, "issuing_office", "") or "",
         getattr(query, "year", "") or "",
         getattr(query, "letter_type", "") or "",

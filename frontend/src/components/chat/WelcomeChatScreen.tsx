@@ -9,9 +9,9 @@ export const use_cases: { title: string; icon: string; items: string[] }[] = [
     title: "Medizintechnik Regulierung",
     icon: "/images/letters.png",
     items: [
-    "Suche FDA Warning Letters mit Status Closeout aus dem Jahr 2024. Ausgabe: Datum, Betreff, URL als Liste.",
+    "Gib mir alle Warning Letters für Issuing Office Center for Tobacco Products mit Letter Issue Date last 30 days. Lasse die anderen Felder empty.",
     "Zeige Warning Letters der Office of Regulatory Affairs aus den letzten 30 Tagen. Lass alle anderen Filter leer.",
-    "Job ‘Stupro’: FDA Warning Letters heute. URL: https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters. Intervall: 5m. Ausgabe: screenshot."
+    "Erstelle bitte einen Scraping-Job Namens Stupro für die: URL: https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and- activities/warning-letters Intervall: 1 Stunde . Ausgabeformat: screenshot"
     ],
   },
   {

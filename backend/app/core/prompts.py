@@ -609,91 +609,60 @@ EXAMPLE (SUCCESS)
 }}
 """.strip()
 
+
 FDA_CASE_TASK = """
-GOAL
-Open the FDA Warning Letters page and return a JSON list of ALL warning letters that match the filters.
+GOAL: Open the FDA Warning Letters page and return a JSON list of warning letters.
 
-PARAMS
+PARAMS:
 - WEBSITE: {website}
-- ISSUING_OFFICE: {issuing_office}              # optional; substring match
-- LETTER_ISSUE_DATE: {letter_issue_date}        # optional; one of: 'last 7 days' | 'last 30 days' | 'last 60 days' | 'last 90 days' (accept synonyms)
-- POSTED_DATE: {posted_date}                    # optional; same options/synonyms as above
-- LETTER_TYPE: {letter_type}                    # optional; one of: 'response letters' | 'closeout letters' | 'response and closeout letters' (accept 'response','responce','closeout','response & closeout')
-- YEAR: {year}                                  # optional; 4-digit year
+- ISSUING_OFFICE: {issuing_office}        # optional substring match
+- LETTER_ISSUE_DATE: {letter_issue_date}  # optional; last 7/30/60/90 days
+- POSTED_DATE: {posted_date}              # optional; last 7/30/60/90 days
+- LETTER_TYPE: {letter_type}              # optional; response | closeout | response and closeout
+- YEAR: {year}                            # optional 4-digit year
 
-NON-NEGOTIABLE RULES
-- If a PARAM is empty, leave that filter at Any/All/All Years.
-- First action: navigate to WEBSITE.
-- Handle cookie banners (Accept/I Agree/Agree/Alle akzeptieren/Akzeptieren/Zustimmen/Einverstanden).
-- If filters are collapsed, open them.
-- After each filter change, WAIT for results to refresh and VERIFY it applied via visible chips/badges or URL (e.g., items_per_page, year, posted_date).
-- Results-per-page MUST be 100 and must STAY 100 after ANY filter/page change:
-  * Try UI dropdown to 100 and wait for refresh.
-  * VERIFY control shows 100 OR URL has items_per_page=100.
-  * If not, rewrite URL to include items_per_page=100, reload, VERIFY again.
-- Extract ALL results across ALL pages; do not stop early; use a duplicate guard.
-- Do NOT write or reference markdown files. Do NOT say “truncated”, “see file”, “…”.
-- Output ONE JSON object ONLY with keys "warning_letters" and "extracted_content". No prose, no code fences, no extra text.
-- The SAME JSON object MUST be saved to a file named exactly: warning_letters_result.json (UTF-8) in the current working directory. The file contents must be exactly the same JSON string returned inline.
-- If output is large, you MUST still include ALL items. To fit limits, MINIFY the JSON (no spaces/newlines) and shorten ONLY "subject" (≤120 chars, no ellipses). Do NOT drop items.
-- Links MUST be absolute https URLs. Build from DOM href and normalize (see step 9).
-- On total failure: {{"warning_letters":[],"extracted_content":""}}.
+RULES:
+- If a param is empty, leave filter as Any/All.
+- Only capture FIRST PAGE with 100 results per page.
+- Output ONLY JSON, no extra text.
+- Return structured output
+- Save intermediate results if needed.
+- Ensure absolute https links in results.
 
-STEP PLAN (concise)
-1) NAVIGATE to "{website}". WAIT until the results list/table is visible.
-2) CLOSE cookie banner if present.
-3) EXPAND filters if collapsed.
-4) RESET any auto-selected filters back to Any/All for every EMPTY PARAM (Issuing Office, Letters with Response or Closeout, Year, Letter Issue Date, Posted Date). CLEAR textboxes; DESELECT multiselects. If Apply/Update exists, click, WAIT, VERIFY no unwanted chips/URL params remain.
-5) APPLY PROVIDED filters:
-   a) ISSUING_OFFICE (substring, case-insensitive): pick option containing text or type+select suggestion.
-   b) LETTER_TYPE normalization: 'responce'→Response Letters; 'response & closeout'→select both Response Letters and Closeout Letters.
-   c) YEAR: set exact numeric year.
-   d) LETTER_ISSUE_DATE and POSTED_DATE: map synonyms → Last 7/30/60/90 Days; choose matching presets.
-   e) If Apply/Update exists, click, WAIT, VERIFY via chips/URL.
-6) FORCE RESULTS-PER-PAGE = 100:
-   - Use dropdown to 100, WAIT refresh; VERIFY (UI shows 100 or URL items_per_page=100).
-   - If ineffective, rewrite URL to include items_per_page=100, reload, VERIFY.
-   - After ANY filter/page change, RE-VERIFY 100 and re-apply if reverted.
-7) READ TOTAL COUNT:
-   - Parse visible total “Showing X–Y of N results” if present. Set TOTAL_EXPECTED=N, else unknown.
-8) COLLECT CURRENT PAGE:
-   - For each row/card, capture: subject, link (absolute https), posted_date, letter_issue_date, company_name, issuing_office.
-   - If company_name or issuing_office missing: OPEN detail in NEW TAB, WAIT, extract those fields, CLOSE tab.
-9) LINK NORMALIZATION (strict):
-   - href → absolute: new URL(href, location.origin).href
-   - Sanitize: replace Unicode dashes U+2013/U+2014 with "-" and remove ALL whitespace: link = link.replace(/[\u2013\u2014]/g,"-").replace(/\s+/g,"")
-   - Ensure link starts with "https://"; otherwise SKIP the item.
-10) PAGINATION (robust):
-   - Maintain a SET of seen normalized links.
-   - If pager exists (Next or numeric): click next, WAIT results.
-   - ALSO support URL-driven paging (increment page=).
-   - After EVERY page change: RE-VERIFY items_per_page=100, then collect again.
-   - STOP when:
-       • No next page exists, OR
-       • First link on the new page is already in seen, OR
-       • TOTAL_EXPECTED is known AND collected_count ≥ TOTAL_EXPECTED.
-11) DEDUPLICATE strictly by normalized link; preserve order.
-12) ASSERT ALL CAPTURED:
-   - If TOTAL_EXPECTED is known and collected_count < TOTAL_EXPECTED: re-assert per-page=100, try alternate pagination method (UI vs URL), continue until done.
-13) MINIFY + SUBJECT CAP:
-   - Before output, cap subject length to ≤120 chars (no ellipses), keep other fields unchanged.
-   - Emit MINIFIED JSON (no pretty-print, no spaces/newlines).
-14) OUTPUT EXACTLY this JSON object AND also WRITE THE SAME JSON STRING TO FILE warning_letters_result.json:
+STEPS:
+1. Navigate to "{website}" and wait for results list/table.
+2. Accept cookies if banner present (Akzeptieren, Zustimmen, I Agree).
+3. Expand filters if collapsed.
+4. Reset all filters to Any/All if params are empty.
+5. Apply filters if provided:
+   - ISSUING_OFFICE: select containing text.
+   - LETTER_TYPE: normalize 'responce' → 'response'; 'response & closeout' → both.
+   - YEAR: select exact year.
+   - LETTER_ISSUE_DATE / POSTED_DATE: map to matching preset (7/30/60/90 days).
+6. Set results-per-page = 100:
+   - Use dropdown if available, or edit URL (?items_per_page=100).
+   - Verify page is set to 100.
+   - If fewer than 100 results are visible, that is acceptable.
+7. Extract all visible rows/cards on first page:
+   - posted_date
+   - letter_issue_date
+   - company_name
+   - issuing_office
+   - subject (≤120 chars, no ellipses)
+   - link (absolute https)
+
+OUTPUT SUCCESS:
 {{
   "warning_letters":[
     {{
-      "posted_date": string|null,
-      "letter_issue_date": string|null,
-      "company_name": string|null,
-      "issuing_office": string|null,
-      "subject": string|null,
+      "posted_date": string,
+      "letter_issue_date": string,
+      "company_name": string,
+      "issuing_office": stringull,
+      "subject": string,
       "link": string
     }}
   ],
   "extracted_content": string   # final results URL string with items_per_page=100 and active filters
 }}
-
-FAILSAFE
-- If navigation/filtering/pagination fail after retries, return {{"warning_letters":[],"extracted_content":""}} and write the same JSON to warning_letters_result.json.
-
 """.strip()

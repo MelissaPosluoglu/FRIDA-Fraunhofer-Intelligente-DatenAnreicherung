@@ -18,7 +18,7 @@ interface FraunhoferMember {
 type TeamMember = FridaMember | FraunhoferMember;
 
 export default function LandingPage() {
-   // Static demo data for the FRIDA student team
+  // Static demo data for the FRIDA student team
   const fridaTeam: FridaMember[] = [
     {
       name: "Faris Uhlig",
@@ -86,7 +86,7 @@ export default function LandingPage() {
     },
   ];
 
-    // Simple tab state: which team to show (or none)
+  // Simple tab state: which team to show (or none)
   const [activeTab, setActiveTab] = useState<"frida" | "fraunhofer" | null>(
     null
   );
@@ -129,7 +129,7 @@ export default function LandingPage() {
             Schnell. Einfach. Präzise.
           </h1>
           <p className="mt-6 text-2xl text-gray-700 drop-shadow-[0_3px_3px_rgba(0,0,0,0.25)]">
-            Lade dein Dokument hoch, und{" "}
+            Stell eine Frage, und{" "}
             <span className="text-[#3A9E8F] font-medium">FRIDA</span> macht den
             Rest
           </p>
@@ -138,7 +138,7 @@ export default function LandingPage() {
           <img
             src="/images/extraktion.png"
             alt="Datei Upload Illustration"
-            className="w-full max-w-md mx-auto"
+            className="w-full max-w-3xl mx-auto"
           />
         </div>
       </div>
@@ -162,17 +162,17 @@ export default function LandingPage() {
               />
               <h3 className="font-bold text-2xl md:text-3xl">
                 {key === "feature1"
-                  ? "Unterstützt viele Formate"
+                  ? "Chat-gesteuerte Suche"
                   : key === "feature2"
                   ? "KI-gestützt"
                   : "Strukturierte Ausgabe"}
               </h3>
               <p className="text-gray-600 mt-2 text-base max-w-md">
                 {key === "feature1"
-                  ? "PDF, Word, Excel und mehr"
+                  ? "Mietwagen & Scraping per natürlicher Sprache"
                   : key === "feature2"
                   ? "Versteht auch komplexe und unstrukturierte Dokumente"
-                  : "Klar aufbereitete Ergebnisse als Tabelle, JSON oder PDF"}
+                  : "Klar aufbereitete Ergebnisse als Tabelle, JSON oder Screenshot"}
               </p>
             </div>
           ))}
@@ -224,13 +224,7 @@ export default function LandingPage() {
                 <p className="text-lg font-semibold mb-1 group-hover:text-[#3A9E8F]">
                   {person.name}
                 </p>
-                <p className="text-sm mb-2 group-hover:text-[#3A9E8F]">
-                  {"matrikelnummer" in person
-                    ? `Matrikelnummer: ${
-                        (person as FridaMember).matrikelnummer
-                      }`
-                    : (person as FraunhoferMember).title}
-                </p>
+
                 <a
                   href={`mailto:${person.email}`}
                   className="inline-flex items-center text-sm underline transition-colors duration-200 group-hover:text-[#2e8c7f]"
