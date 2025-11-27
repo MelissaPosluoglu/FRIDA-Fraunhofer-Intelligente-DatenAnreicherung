@@ -19,7 +19,7 @@ Follow these steps to set up the development environment:
 ## 🔁 1. Clone the actual Repository
 
 ```bash
-git clone https://gitlab.cc-asp.fraunhofer.de/fraunhofer-iao-applied-ai/studienprojekte/ss2025-datenextraktion.git
+git clone https://github.com/MelissaPosluoglu/FRIDA-Fraunhofer-Intelligente-DatenAnreicherung.git
 
 ```
 
